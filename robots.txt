@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Replace https://realskills756.github.io/digitaladagency with verified custom domain once configured
+Sitemap: https://realskills756.github.io/digitaladagency/sitemap.xml
